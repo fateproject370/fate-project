@@ -9,7 +9,7 @@ FATE Project is an independent software project focused on practical Android app
 - [Genesis Business](https://www.rustore.ru/catalog/app/com.fateproject.genesis) — structured support for complex business decisions.
 
 ### Telegram
-- Психология дизайна (Design Psychology) — a completed Telegram bot.
+- [Психолог дизайна | Design Psychologist](https://t.me/design_psychologist_bot) — interior style by personality; AI draws the room in that style.
 - [Монетка судьбы | Fate Coin](https://t.me/monetka_sudby_bot)
 - [Столицы мира | World Capitals](https://t.me/capitals_world_game_bot)
 - [Калькулятор маржинальности | Margin Bot](https://t.me/margin_business_bot)

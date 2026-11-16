@@ -8,10 +8,11 @@ FATE Project currently focuses on practical software products, web tools and Tel
   - RuStore: https://www.rustore.ru/catalog/app/com.fateproject.costandprofit
 - **Genesis Business** — structured support for complex business decisions, scenarios and risks.
   - RuStore: https://www.rustore.ru/catalog/app/com.fateproject.genesis
-- **Design psychology project** — currently in development and preparation for a public version.
 
 ## Telegram bots
 
+- **Психолог дизайна / Design Psychologist** — interior style by personality in 6 questions; AI draws the room in that style.
+  - https://t.me/design_psychologist_bot
 - **Монетка судьбы / Fate Coin** — random choice between two options.
   - https://t.me/monetka_sudby_bot
 - **Столицы мира / World Capitals** — learning tool for world capitals.
