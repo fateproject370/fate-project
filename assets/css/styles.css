@@ -730,8 +730,8 @@ body.tech-site,body.travel-site{background-color:#07111d;background-image:radial
 html{background:#020a11}
 body.tech-site,body.travel-site{position:relative;min-height:100vh;background:#02101b!important;isolation:isolate}
 body.tech-site:before,body.travel-site:before{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;background-size:cover;background-position:center center;background-repeat:no-repeat;filter:saturate(1.3) contrast(1.2)}
-body.tech-site:before{background-image:url('https://images.unsplash.com/photo-1752742111841-f490c48aa668?auto=format&fit=crop&w=2200&q=80')}
-body.travel-site:before{background-image:url('https://images.unsplash.com/photo-1760581190058-b492570add9d?auto=format&fit=crop&w=2200&q=80')}
+body.tech-site:before{background-image:url('/assets/img/cinematic-tech.svg')}
+body.travel-site:before{background-image:url('/assets/img/cinematic-travel.svg')}
 body.tech-site:after,body.travel-site:after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(90deg,rgba(0,15,28,.2) 0%,rgba(0,10,20,.71) 17%,rgba(1,12,24,.75) 50%,rgba(0,11,21,.66) 82%,rgba(0,18,35,.25) 100%),linear-gradient(180deg,rgba(3,14,24,.08),rgba(1,9,20,.48) 65%,rgba(1,7,17,.75));}
 body.travel-site:after{background:linear-gradient(90deg,rgba(0,17,29,.28),rgba(1,13,27,.79) 19%,rgba(1,11,23,.82) 52%,rgba(1,13,27,.75) 83%,rgba(0,23,42,.35)),linear-gradient(180deg,rgba(3,18,32,.08),rgba(2,9,19,.64))}
 body.tech-site .page-shell,body.travel-site .page-shell{position:relative;z-index:1}
@@ -779,3 +779,8 @@ body.travel-site .hero-tech .button{box-shadow:0 0 24px rgba(0,199,254,.22)}
  body.travel-site .scene-travel .card-grid{grid-template-columns:1fr}
  body.travel-site .scene-travel .card{min-height:0}
 }
+
+/* Asset verification fix: site-owned illustrations, no third-party image request */
+body.tech-site:before,body.travel-site:before{filter:contrast(1.13) saturate(1.45);opacity:1;background-size:cover!important;background-position:center!important}
+body.tech-site:after,body.travel-site:after{background:linear-gradient(90deg,rgba(0,7,16,.10),rgba(0,8,18,.64) 22%,rgba(0,9,20,.67) 70%,rgba(0,9,18,.13)),linear-gradient(0deg,rgba(0,8,20,.35),transparent 80%)}
+@media(max-width:640px){body.tech-site:after,body.travel-site:after{background:rgba(0,9,23,.70)}}
