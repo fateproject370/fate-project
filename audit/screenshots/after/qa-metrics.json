@@ -1,0 +1,266 @@
+[
+  {
+    "page": "home-ru",
+    "size": "desktop-1672x941",
+    "overflow": false,
+    "brokenImages": 0,
+    "navLanguages": [
+      "RU",
+      "EN",
+      "中文"
+    ]
+  },
+  {
+    "page": "products-ru",
+    "size": "desktop-1672x941",
+    "overflow": false,
+    "brokenImages": 0,
+    "navLanguages": [
+      "RU",
+      "EN",
+      "中文"
+    ]
+  },
+  {
+    "page": "travel-ru",
+    "size": "desktop-1672x941",
+    "overflow": false,
+    "brokenImages": 0,
+    "navLanguages": [
+      "RU",
+      "EN",
+      "中文"
+    ]
+  },
+  {
+    "page": "about-ru",
+    "size": "desktop-1672x941",
+    "overflow": false,
+    "brokenImages": 0,
+    "navLanguages": [
+      "RU",
+      "EN",
+      "中文"
+    ]
+  },
+  {
+    "page": "home-en",
+    "size": "desktop-1672x941",
+    "overflow": false,
+    "brokenImages": 0,
+    "navLanguages": [
+      "RU",
+      "EN",
+      "中文"
+    ]
+  },
+  {
+    "page": "products-en",
+    "size": "desktop-1672x941",
+    "overflow": false,
+    "brokenImages": 0,
+    "navLanguages": [
+      "RU",
+      "EN",
+      "中文"
+    ]
+  },
+  {
+    "page": "travel-en",
+    "size": "desktop-1672x941",
+    "overflow": false,
+    "brokenImages": 0,
+    "navLanguages": [
+      "RU",
+      "EN",
+      "中文"
+    ]
+  },
+  {
+    "page": "about-en",
+    "size": "desktop-1672x941",
+    "overflow": false,
+    "brokenImages": 0,
+    "navLanguages": [
+      "RU",
+      "EN",
+      "中文"
+    ]
+  },
+  {
+    "page": "home-zh",
+    "size": "desktop-1672x941",
+    "overflow": false,
+    "brokenImages": 0,
+    "navLanguages": [
+      "RU",
+      "EN",
+      "中文"
+    ]
+  },
+  {
+    "page": "products-zh",
+    "size": "desktop-1672x941",
+    "overflow": false,
+    "brokenImages": 0,
+    "navLanguages": [
+      "RU",
+      "EN",
+      "中文"
+    ]
+  },
+  {
+    "page": "travel-zh",
+    "size": "desktop-1672x941",
+    "overflow": false,
+    "brokenImages": 0,
+    "navLanguages": [
+      "RU",
+      "EN",
+      "中文"
+    ]
+  },
+  {
+    "page": "about-zh",
+    "size": "desktop-1672x941",
+    "overflow": false,
+    "brokenImages": 0,
+    "navLanguages": [
+      "RU",
+      "EN",
+      "中文"
+    ]
+  },
+  {
+    "page": "home-ru",
+    "size": "mobile-390x844",
+    "overflow": false,
+    "brokenImages": 0,
+    "navLanguages": [
+      "RU",
+      "EN",
+      "中文"
+    ]
+  },
+  {
+    "page": "products-ru",
+    "size": "mobile-390x844",
+    "overflow": false,
+    "brokenImages": 0,
+    "navLanguages": [
+      "RU",
+      "EN",
+      "中文"
+    ]
+  },
+  {
+    "page": "travel-ru",
+    "size": "mobile-390x844",
+    "overflow": false,
+    "brokenImages": 0,
+    "navLanguages": [
+      "RU",
+      "EN",
+      "中文"
+    ]
+  },
+  {
+    "page": "about-ru",
+    "size": "mobile-390x844",
+    "overflow": false,
+    "brokenImages": 0,
+    "navLanguages": [
+      "RU",
+      "EN",
+      "中文"
+    ]
+  },
+  {
+    "page": "home-en",
+    "size": "mobile-390x844",
+    "overflow": false,
+    "brokenImages": 0,
+    "navLanguages": [
+      "RU",
+      "EN",
+      "中文"
+    ]
+  },
+  {
+    "page": "products-en",
+    "size": "mobile-390x844",
+    "overflow": false,
+    "brokenImages": 0,
+    "navLanguages": [
+      "RU",
+      "EN",
+      "中文"
+    ]
+  },
+  {
+    "page": "travel-en",
+    "size": "mobile-390x844",
+    "overflow": false,
+    "brokenImages": 0,
+    "navLanguages": [
+      "RU",
+      "EN",
+      "中文"
+    ]
+  },
+  {
+    "page": "about-en",
+    "size": "mobile-390x844",
+    "overflow": false,
+    "brokenImages": 0,
+    "navLanguages": [
+      "RU",
+      "EN",
+      "中文"
+    ]
+  },
+  {
+    "page": "home-zh",
+    "size": "mobile-390x844",
+    "overflow": false,
+    "brokenImages": 0,
+    "navLanguages": [
+      "RU",
+      "EN",
+      "中文"
+    ]
+  },
+  {
+    "page": "products-zh",
+    "size": "mobile-390x844",
+    "overflow": false,
+    "brokenImages": 0,
+    "navLanguages": [
+      "RU",
+      "EN",
+      "中文"
+    ]
+  },
+  {
+    "page": "travel-zh",
+    "size": "mobile-390x844",
+    "overflow": false,
+    "brokenImages": 0,
+    "navLanguages": [
+      "RU",
+      "EN",
+      "中文"
+    ]
+  },
+  {
+    "page": "about-zh",
+    "size": "mobile-390x844",
+    "overflow": false,
+    "brokenImages": 0,
+    "navLanguages": [
+      "RU",
+      "EN",
+      "中文"
+    ]
+  }
+]
