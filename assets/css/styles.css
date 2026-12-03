@@ -667,3 +667,24 @@ p {
 .rudar-simple{padding:clamp(28px,5vw,56px);border:1px solid rgba(115,195,231,.32);border-radius:24px;background:linear-gradient(115deg,#182b42,#0d1628 75%);box-shadow:0 16px 38px rgba(0,0,0,.24)}
 .rudar-simple h2{color:#f2f7ff;font-size:clamp(2rem,4.4vw,3.8rem);margin-bottom:20px}
 .rudar-simple .eyebrow{margin-bottom:16px}
+
+/* FATE PROJECT TECHNOLOGY — industrial digital design */
+:root{--bg:#060a12;--bg-soft:#091322;--gold:#e5edf8;--gold-strong:#a1e5ff;--text:#eff6fc;--muted:#a9bfd2;--border:rgba(99,165,208,.26);--border-strong:rgba(96,209,246,.56);--cyan:#5be3ff}
+body{background:radial-gradient(ellipse at 87% 2%,rgba(4,91,157,.16),transparent 40%),linear-gradient(180deg,#07101e,#050811 60rem);color:var(--text)}
+.site-header{border-bottom-color:rgba(115,170,205,.2);background:rgba(4,10,19,.94)}
+.site-nav a:hover,.site-nav a[aria-current="page"]{background:rgba(66,158,218,.15)}
+.brand-link{font-weight:850;letter-spacing:.065em;gap:6px}
+.brand-strong{color:#fff}.brand-tech{color:#70e1ff;font-size:.78em;letter-spacing:.15em}
+.lang-switch{border:1px solid rgba(112,200,241,.5);margin-left:7px}
+.hero-tech{position:relative;isolation:isolate;overflow:hidden;padding-inline:clamp(20px,4vw,48px);border:1px solid rgba(106,165,203,.18);border-radius:26px;background:linear-gradient(105deg,rgba(6,16,29,.97) 0%,rgba(7,20,36,.94) 56%,rgba(5,15,29,.64)),radial-gradient(circle at 82% 45%,rgba(38,134,212,.18),transparent 36%);box-shadow:0 24px 75px rgba(0,0,0,.25)}
+.hero-tech:before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background-image:linear-gradient(rgba(88,157,205,.085) 1px,transparent 1px),linear-gradient(90deg,rgba(88,157,205,.085) 1px,transparent 1px);background-size:46px 46px;mask-image:linear-gradient(90deg,transparent 12%,#000 100%)}
+.hero-tech:after{content:"";position:absolute;width:min(64vw,600px);aspect-ratio:1;right:-16%;top:-19%;z-index:-1;pointer-events:none;border:1px solid rgba(98,198,248,.24);border-radius:50%;box-shadow:0 0 0 75px rgba(78,182,239,.025),0 0 0 150px rgba(78,182,239,.02),inset 0 0 60px rgba(52,137,204,.05);background:repeating-radial-gradient(circle,transparent 0 66px,rgba(77,161,219,.1) 67px,transparent 68px)}
+.hero-tech h1{color:#f4f9ff;text-shadow:0 10px 24px rgba(0,0,0,.3)}
+.hero-tech .lead{max-width:670px;color:#c5d6e5}
+.hero-tech .button{background:linear-gradient(110deg,#83e7fa,#49b8f3);color:#07111d;border-color:#78d5ed;box-shadow:0 14px 36px rgba(27,139,220,.2)}
+.hero-tech .button-secondary{background:rgba(33,63,90,.5);color:#e8f7ff}
+h2{color:#e3edf8}
+.eyebrow{color:#72ddfb}
+.rudar-simple{position:relative;overflow:hidden;background:radial-gradient(circle at 92% 20%,rgba(47,173,239,.2),transparent 45%),linear-gradient(125deg,#142c40,#08121e)}
+.rudar-simple:after{content:"";position:absolute;right:5%;top:5%;width:170px;height:170px;border:1px solid rgba(101,189,238,.18);border-radius:50%;box-shadow:0 0 0 34px rgba(101,189,238,.035),0 0 0 72px rgba(101,189,238,.02);pointer-events:none}
+@media(max-width:640px){.hero-tech{padding-inline:18px}.hero-tech:after{right:-70%;width:380px}.brand-link{white-space:normal;flex-wrap:wrap;font-size:.9rem}.brand-tech{font-size:.68rem}}
