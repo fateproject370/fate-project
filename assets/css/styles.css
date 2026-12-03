@@ -705,3 +705,20 @@ body.tech-site{background:radial-gradient(ellipse at 18% 0%,rgba(21,84,137,.16),
 .scene-travel .card:hover,.scene-tech .card:hover{border-color:rgba(118,210,239,.58)}
 .rudar-simple{background-image:linear-gradient(110deg,rgba(11,28,47,.90),rgba(8,21,34,.74)),url('/assets/img/tech-infrastructure.svg');background-position:center,right center;background-size:cover}
 @media(max-width:640px){.scene-travel,.scene-tech{padding:24px 14px;border-radius:18px}.scene-travel::before,.scene-tech::before{opacity:.19;background-size:auto 100%}.travel-site .hero-tech{background-position:center,60% center}}
+
+/* FATE visual revision 2: visibly architectural backgrounds, readable overlays */
+:root{--max-width:1180px}
+body.tech-site,body.travel-site{background-color:#07111d;background-image:radial-gradient(ellipse at 74% 10%,rgba(50,121,161,.28),transparent 40%),linear-gradient(180deg,#071827 0%,#06101b 54%,#050a13 100%)}
+.hero-tech{min-height:410px;background-image:linear-gradient(90deg,rgba(4,13,25,.94) 0%,rgba(5,15,28,.79) 43%,rgba(5,18,33,.28) 100%),url('/assets/img/tech-infrastructure.svg')!important;background-size:cover,cover!important;background-position:center,center!important}
+.travel-site .hero-tech{background-image:linear-gradient(90deg,rgba(4,13,25,.92) 0%,rgba(6,17,30,.76) 44%,rgba(5,17,30,.15) 100%),url('/assets/img/travel-skyline.svg')!important}
+.hero-tech::before{opacity:.26!important}
+.hero-tech::after{opacity:.3}
+.scene-travel,.scene-tech{background:linear-gradient(140deg,rgba(17,42,60,.66),rgba(7,20,34,.78));border-color:rgba(100,185,225,.32)}
+.scene-travel::before,.scene-tech::before{opacity:.76!important;background-image:url('/assets/img/tech-infrastructure.svg')!important;background-position:right center;background-size:cover}
+.scene-travel::before{background-image:url('/assets/img/travel-skyline.svg')!important}
+.scene-travel::after,.scene-tech::after{background:linear-gradient(90deg,rgba(4,12,24,.46),rgba(4,12,24,.04) 70%)}
+.scene-travel .card,.scene-tech .card{background:rgba(9,20,36,.94);border-color:rgba(134,205,235,.30)}
+.rudar-simple{background-image:linear-gradient(90deg,rgba(8,21,36,.94),rgba(8,21,36,.58) 70%,rgba(8,21,36,.26)),url('/assets/img/tech-infrastructure.svg')}
+.lang-switch{font-size:.77rem!important;padding-inline:9px!important}
+@media(min-width:1000px){.hero-tech{min-height:475px}.scene-travel,.scene-tech{padding-block:52px}}
+@media(max-width:640px){.hero-tech{min-height:0;background-image:linear-gradient(90deg,rgba(4,13,25,.96),rgba(4,13,25,.72)),url('/assets/img/tech-infrastructure.svg')!important}.travel-site .hero-tech{background-image:linear-gradient(90deg,rgba(4,13,25,.96),rgba(4,13,25,.72)),url('/assets/img/travel-skyline.svg')!important}.scene-travel::before,.scene-tech::before{opacity:.32!important}}
