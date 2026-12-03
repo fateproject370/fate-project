@@ -662,3 +662,8 @@ p {
 @media(max-width:900px){.category-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:640px){.category-grid,.feature-panel{grid-template-columns:1fr}.category-card{min-height:175px}.rudar-mark{min-height:150px}.rudar-mark span{font-size:6rem}}
 @media(prefers-reduced-motion:reduce){.category-card,.card{transition:none}.category-card:hover{transform:none}}
+
+/* Focused RUDAR project teaser */
+.rudar-simple{padding:clamp(28px,5vw,56px);border:1px solid rgba(115,195,231,.32);border-radius:24px;background:linear-gradient(115deg,#182b42,#0d1628 75%);box-shadow:0 16px 38px rgba(0,0,0,.24)}
+.rudar-simple h2{color:#f2f7ff;font-size:clamp(2rem,4.4vw,3.8rem);margin-bottom:20px}
+.rudar-simple .eyebrow{margin-bottom:16px}
