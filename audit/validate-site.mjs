@@ -107,6 +107,21 @@ const languageExpectations = new Map([
   ['zh-cn/about.html', ['/founder.html', '/en/about.html', '/zh-cn/about.html']],
 ]);
 
+const menuLabels = new Map([
+  ['index.html', 'Меню'],
+  ['products.html', 'Меню'],
+  ['travel.html', 'Меню'],
+  ['founder.html', 'Меню'],
+  ['en/index.html', 'Menu'],
+  ['en/products.html', 'Menu'],
+  ['en/travel.html', 'Menu'],
+  ['en/about.html', 'Menu'],
+  ['zh-cn/index.html', '菜单'],
+  ['zh-cn/products.html', '菜单'],
+  ['zh-cn/travel.html', '菜单'],
+  ['zh-cn/about.html', '菜单'],
+]);
+
 for (const [path, expectedHrefs] of languageExpectations) {
   const source = sourceByPage.get(path);
   const nav = source?.match(/<nav\b[\s\S]*?<\/nav>/i)?.[0] ?? '';
@@ -114,6 +129,14 @@ for (const [path, expectedHrefs] of languageExpectations) {
     .map((match) => attr(match[0], 'href'));
   if (JSON.stringify(switches) !== JSON.stringify(expectedHrefs)) {
     failures.push(`${path}: language switch mismatch ${JSON.stringify(switches)}`);
+  }
+
+  const expectedMenuLabel = menuLabels.get(path);
+  const toggle = source?.match(/<button\b[^>]*class=(?:"[^"]*nav-toggle[^"]*"|'[^']*nav-toggle[^']*')[^>]*>[\s\S]*?<\/button>/i)?.[0] ?? '';
+  const navigation = source?.match(/<nav\b[^>]*id=(?:"site-navigation"|'site-navigation')[^>]*>[\s\S]*?<\/nav>/i)?.[0] ?? '';
+  const navigationScript = /<script\b[^>]*src=(?:"\/assets\/js\/navigation\.js\?v=20261204"|'\/assets\/js\/navigation\.js\?v=20261204')[^>]*\sdefer(?:\s|>|=)/i.test(source ?? '');
+  if (!toggle || !navigation || !navigationScript || !toggle.includes(`>${expectedMenuLabel}<`) || !/aria-expanded="false"/i.test(toggle)) {
+    failures.push(`${path}: accessible mobile menu missing or mislabeled`);
   }
 }
 
@@ -129,6 +152,7 @@ const result = {
     missingTargets: failures.filter((item) => item.includes('missing local target') || item.includes('missing URL')).length,
     missingFragments: failures.filter((item) => item.includes('missing fragment')).length,
     imagesWithoutAlt: failures.filter((item) => item.includes('image without alt')).length,
+    accessibleMobileMenus: languageExpectations.size - failures.filter((item) => item.includes('accessible mobile menu')).length,
     importantCount,
   },
   failures,

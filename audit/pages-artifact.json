@@ -1,0 +1,74 @@
+{
+  "passed": true,
+  "summary": {
+    "sourceFiles": 104,
+    "publishFiles": 36,
+    "htmlPages": 25,
+    "excludedSourceFiles": 68,
+    "publicFindings": 0,
+    "allowedLegalNotices": 2
+  },
+  "configSha256": "9b18bcf3f6bb92714cebe72a672fbec25d6ff959fed5deaf41a5098e16865014",
+  "publishFiles": [
+    "404.html",
+    "app-ads.txt",
+    "assets/css/styles.css",
+    "assets/fonts/TwemojiCountryFlags.woff",
+    "assets/img/tech-datacenter-cinematic.jpg",
+    "assets/img/travel-airport-cinematic.jpg",
+    "assets/js/navigation.js",
+    "CNAME",
+    "en/about.html",
+    "en/coin-flip.html",
+    "en/index.html",
+    "en/margin-calculator.html",
+    "en/products.html",
+    "en/travel.html",
+    "en/world-capitals-quiz.html",
+    "founder.html",
+    "genesis-privacy.html",
+    "google83134ce61dc3cd2c.html",
+    "holder-verification.html",
+    "index.html",
+    "kalkulyator-marzhi.html",
+    "litepaper.html",
+    "margin-calculator.png",
+    "podbrosit-monetku.html",
+    "products.html",
+    "robots.txt",
+    "sitemap.xml",
+    "stolitsy-mira-test.html",
+    "token-transparency.html",
+    "travel.html",
+    "world-capitals-quiz.png",
+    "yandex_45732fd08187c99e.html",
+    "zh-cn/about.html",
+    "zh-cn/index.html",
+    "zh-cn/products.html",
+    "zh-cn/travel.html"
+  ],
+  "excludedEntries": [
+    "audit",
+    "docs",
+    "README.md",
+    "PRODUCTS.md",
+    "assets/img/cinematic-tech.svg",
+    "assets/img/cinematic-travel.svg",
+    "assets/img/tech-infrastructure.svg",
+    "assets/img/travel-skyline.svg"
+  ],
+  "allowedLegalNotices": [
+    {
+      "path": "genesis-privacy.html",
+      "rule": "service attribution",
+      "value": "OpenAI"
+    },
+    {
+      "path": "genesis-privacy.html",
+      "rule": "service attribution",
+      "value": "OpenAI"
+    }
+  ],
+  "publicFindings": [],
+  "failures": []
+}

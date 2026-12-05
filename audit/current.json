@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "label": "current",
-  "baseCommit": "1b4bebe9ac157a0463f0dbbae133663fd5fa27bf",
+  "baseCommit": "970a9ae7c9074eeba53126bee7fc976fab4f328d",
   "summary": {
-    "trackedFiles": 42,
+    "trackedFiles": 44,
     "htmlPages": 25,
     "anchors": 343,
     "externalAnchors": 108,
     "sponsoredAnchors": 57,
-    "scriptElements": 17,
+    "scriptElements": 29,
     "externalScripts": 0,
     "statuses": 72
   },
@@ -1618,7 +1618,18 @@
           "text": "Русский"
         }
       ],
-      "scripts": [],
+      "scripts": [
+        {
+          "index": 0,
+          "openingTag": "<script src=\"/assets/js/navigation.js?v=20261204\" defer>",
+          "src": "/assets/js/navigation.js?v=20261204",
+          "type": null,
+          "async": false,
+          "defer": true,
+          "inlineSha256": null,
+          "inlineUrls": []
+        }
+      ],
       "linkElements": [
         {
           "index": 0,
@@ -1644,7 +1655,7 @@
         {
           "index": 3,
           "rel": "stylesheet",
-          "href": "/assets/css/styles.css?v=20261203cinematic3",
+          "href": "/assets/css/styles.css?v=20261204cinematic4",
           "hreflang": null,
           "media": null
         },
@@ -2122,7 +2133,18 @@
           "text": "Русский"
         }
       ],
-      "scripts": [],
+      "scripts": [
+        {
+          "index": 0,
+          "openingTag": "<script src=\"/assets/js/navigation.js?v=20261204\" defer>",
+          "src": "/assets/js/navigation.js?v=20261204",
+          "type": null,
+          "async": false,
+          "defer": true,
+          "inlineSha256": null,
+          "inlineUrls": []
+        }
+      ],
       "linkElements": [
         {
           "index": 0,
@@ -2155,7 +2177,7 @@
         {
           "index": 4,
           "rel": "stylesheet",
-          "href": "/assets/css/styles.css?v=20261203cinematic3",
+          "href": "/assets/css/styles.css?v=20261204cinematic4",
           "hreflang": null,
           "media": null
         },
@@ -2672,7 +2694,18 @@
           "text": "Русский"
         }
       ],
-      "scripts": [],
+      "scripts": [
+        {
+          "index": 0,
+          "openingTag": "<script src=\"/assets/js/navigation.js?v=20261204\" defer>",
+          "src": "/assets/js/navigation.js?v=20261204",
+          "type": null,
+          "async": false,
+          "defer": true,
+          "inlineSha256": null,
+          "inlineUrls": []
+        }
+      ],
       "linkElements": [
         {
           "index": 0,
@@ -2705,7 +2738,7 @@
         {
           "index": 4,
           "rel": "stylesheet",
-          "href": "/assets/css/styles.css?v=20261203cinematic3",
+          "href": "/assets/css/styles.css?v=20261204cinematic4",
           "hreflang": null,
           "media": null
         },
@@ -3000,6 +3033,16 @@
           "inlineUrls": [
             "https://tpembars.com/NjEwNjgy.js?t=610682"
           ]
+        },
+        {
+          "index": 1,
+          "openingTag": "<script src=\"/assets/js/navigation.js?v=20261204\" defer>",
+          "src": "/assets/js/navigation.js?v=20261204",
+          "type": null,
+          "async": false,
+          "defer": true,
+          "inlineSha256": null,
+          "inlineUrls": []
         }
       ],
       "linkElements": [
@@ -3027,7 +3070,7 @@
         {
           "index": 3,
           "rel": "stylesheet",
-          "href": "/assets/css/styles.css?v=20261203cinematic3",
+          "href": "/assets/css/styles.css?v=20261204cinematic4",
           "hreflang": null,
           "media": null
         },
@@ -3585,7 +3628,18 @@
           "text": "Контакт"
         }
       ],
-      "scripts": [],
+      "scripts": [
+        {
+          "index": 0,
+          "openingTag": "<script src=\"/assets/js/navigation.js?v=20261204\" defer>",
+          "src": "/assets/js/navigation.js?v=20261204",
+          "type": null,
+          "async": false,
+          "defer": true,
+          "inlineSha256": null,
+          "inlineUrls": []
+        }
+      ],
       "linkElements": [
         {
           "index": 0,
@@ -3611,7 +3665,7 @@
         {
           "index": 3,
           "rel": "stylesheet",
-          "href": "/assets/css/styles.css?v=20261203cinematic3",
+          "href": "/assets/css/styles.css?v=20261204cinematic4",
           "hreflang": null,
           "media": null
         },
@@ -4134,6 +4188,16 @@
             "https://schema.org",
             "https://fateproject.ru/"
           ]
+        },
+        {
+          "index": 1,
+          "openingTag": "<script src=\"/assets/js/navigation.js?v=20261204\" defer>",
+          "src": "/assets/js/navigation.js?v=20261204",
+          "type": null,
+          "async": false,
+          "defer": true,
+          "inlineSha256": null,
+          "inlineUrls": []
         }
       ],
       "linkElements": [
@@ -4147,7 +4211,7 @@
         {
           "index": 1,
           "rel": "stylesheet",
-          "href": "/assets/css/styles.css?v=20261203cinematic3",
+          "href": "/assets/css/styles.css?v=20261204cinematic4",
           "hreflang": null,
           "media": null
         },
@@ -5206,7 +5270,18 @@
           "text": "Контакт"
         }
       ],
-      "scripts": [],
+      "scripts": [
+        {
+          "index": 0,
+          "openingTag": "<script src=\"/assets/js/navigation.js?v=20261204\" defer>",
+          "src": "/assets/js/navigation.js?v=20261204",
+          "type": null,
+          "async": false,
+          "defer": true,
+          "inlineSha256": null,
+          "inlineUrls": []
+        }
+      ],
       "linkElements": [
         {
           "index": 0,
@@ -5218,7 +5293,7 @@
         {
           "index": 1,
           "rel": "stylesheet",
-          "href": "/assets/css/styles.css?v=20261203cinematic3",
+          "href": "/assets/css/styles.css?v=20261204cinematic4",
           "hreflang": null,
           "media": null
         },
@@ -5983,6 +6058,16 @@
           "inlineUrls": [
             "https://tpembars.com/NjEwNjgy.js?t=610682"
           ]
+        },
+        {
+          "index": 1,
+          "openingTag": "<script src=\"/assets/js/navigation.js?v=20261204\" defer>",
+          "src": "/assets/js/navigation.js?v=20261204",
+          "type": null,
+          "async": false,
+          "defer": true,
+          "inlineSha256": null,
+          "inlineUrls": []
         }
       ],
       "linkElements": [
@@ -6010,7 +6095,7 @@
         {
           "index": 3,
           "rel": "stylesheet",
-          "href": "/assets/css/styles.css?v=20261203cinematic3",
+          "href": "/assets/css/styles.css?v=20261204cinematic4",
           "hreflang": null,
           "media": null
         },
@@ -6264,7 +6349,18 @@
           "text": "联系我们"
         }
       ],
-      "scripts": [],
+      "scripts": [
+        {
+          "index": 0,
+          "openingTag": "<script src=\"/assets/js/navigation.js?v=20261204\" defer>",
+          "src": "/assets/js/navigation.js?v=20261204",
+          "type": null,
+          "async": false,
+          "defer": true,
+          "inlineSha256": null,
+          "inlineUrls": []
+        }
+      ],
       "linkElements": [
         {
           "index": 0,
@@ -6304,7 +6400,7 @@
         {
           "index": 5,
           "rel": "stylesheet",
-          "href": "/assets/css/styles.css?v=20261203cinematic3",
+          "href": "/assets/css/styles.css?v=20261204cinematic4",
           "hreflang": null,
           "media": null
         }
@@ -6525,7 +6621,18 @@
           "text": "联系我们"
         }
       ],
-      "scripts": [],
+      "scripts": [
+        {
+          "index": 0,
+          "openingTag": "<script src=\"/assets/js/navigation.js?v=20261204\" defer>",
+          "src": "/assets/js/navigation.js?v=20261204",
+          "type": null,
+          "async": false,
+          "defer": true,
+          "inlineSha256": null,
+          "inlineUrls": []
+        }
+      ],
       "linkElements": [
         {
           "index": 0,
@@ -6565,7 +6672,7 @@
         {
           "index": 5,
           "rel": "stylesheet",
-          "href": "/assets/css/styles.css?v=20261203cinematic3",
+          "href": "/assets/css/styles.css?v=20261204cinematic4",
           "hreflang": null,
           "media": null
         }
@@ -6819,7 +6926,18 @@
           "text": "联系我们"
         }
       ],
-      "scripts": [],
+      "scripts": [
+        {
+          "index": 0,
+          "openingTag": "<script src=\"/assets/js/navigation.js?v=20261204\" defer>",
+          "src": "/assets/js/navigation.js?v=20261204",
+          "type": null,
+          "async": false,
+          "defer": true,
+          "inlineSha256": null,
+          "inlineUrls": []
+        }
+      ],
       "linkElements": [
         {
           "index": 0,
@@ -6859,7 +6977,7 @@
         {
           "index": 5,
           "rel": "stylesheet",
-          "href": "/assets/css/styles.css?v=20261203cinematic3",
+          "href": "/assets/css/styles.css?v=20261204cinematic4",
           "hreflang": null,
           "media": null
         }
@@ -7176,7 +7294,18 @@
           "text": "联系我们"
         }
       ],
-      "scripts": [],
+      "scripts": [
+        {
+          "index": 0,
+          "openingTag": "<script src=\"/assets/js/navigation.js?v=20261204\" defer>",
+          "src": "/assets/js/navigation.js?v=20261204",
+          "type": null,
+          "async": false,
+          "defer": true,
+          "inlineSha256": null,
+          "inlineUrls": []
+        }
+      ],
       "linkElements": [
         {
           "index": 0,
@@ -7216,7 +7345,7 @@
         {
           "index": 5,
           "rel": "stylesheet",
-          "href": "/assets/css/styles.css?v=20261203cinematic3",
+          "href": "/assets/css/styles.css?v=20261204cinematic4",
           "hreflang": null,
           "media": null
         }
@@ -7328,6 +7457,11 @@
   ],
   "files": [
     {
+      "path": "_config.yml",
+      "bytes": 201,
+      "sha256": "9b18bcf3f6bb92714cebe72a672fbec25d6ff959fed5deaf41a5098e16865014"
+    },
+    {
       "path": "404.html",
       "bytes": 1022,
       "sha256": "e3707a14f73c7d66918423ec93f4e37190d84d3ea877322f9da317454d16d126"
@@ -7339,8 +7473,8 @@
     },
     {
       "path": "assets/css/styles.css",
-      "bytes": 22312,
-      "sha256": "941b77efbf725ecd950e23c00600cf66d185d38815a4230171a3fd96dd61ab16"
+      "bytes": 25331,
+      "sha256": "5f3136385715da59108ab71e79046d400ec8f99ee85808f681ce163f4540321d"
     },
     {
       "path": "assets/fonts/TwemojiCountryFlags.woff",
@@ -7359,8 +7493,8 @@
     },
     {
       "path": "assets/img/tech-datacenter-cinematic.jpg",
-      "bytes": 201033,
-      "sha256": "a7fbc77bb62538a0a12af6041a200d0c4b7173049d1f9538f73641dadbf3574e"
+      "bytes": 200973,
+      "sha256": "f4231c201146e746bde74ddfbf96c0cef9b8df4353a3bc28766f910aff6bb8e0"
     },
     {
       "path": "assets/img/tech-infrastructure.svg",
@@ -7369,13 +7503,18 @@
     },
     {
       "path": "assets/img/travel-airport-cinematic.jpg",
-      "bytes": 211856,
-      "sha256": "187777768342182b4f1e8570f1e1a8c74e24e77763ab1ed9c3b3f48122129f50"
+      "bytes": 211796,
+      "sha256": "69ee3095c451e5c4e2e7afa01b577198ddcbd797f6dd3e46a032229ec7064575"
     },
     {
       "path": "assets/img/travel-skyline.svg",
       "bytes": 1979,
       "sha256": "6543196a2dcdb46d4477c66ee7e5b9dfc4aa2cfc3e5074f0bb819af7aea5d82b"
+    },
+    {
+      "path": "assets/js/navigation.js",
+      "bytes": 1132,
+      "sha256": "b2e3dd27acca1111b98422a94a5f4b796e3e7f06a94132446100ed6f06c73a64"
     },
     {
       "path": "CNAME",
@@ -7389,8 +7528,8 @@
     },
     {
       "path": "en/about.html",
-      "bytes": 2694,
-      "sha256": "b0820058c70eb1c58df91fd4abb87d5c9c4564b15834f351b68becfd2f8bcd78"
+      "bytes": 3043,
+      "sha256": "daff501e854c5a24e77f5ca7e0cb866e0e6d1f5e4dddfd01daf5fbc7900e7b2f"
     },
     {
       "path": "en/coin-flip.html",
@@ -7399,8 +7538,8 @@
     },
     {
       "path": "en/index.html",
-      "bytes": 3686,
-      "sha256": "e5b191d84ed5b8193e97b572948940519c15d9a7f2625414f00dde0bad534659"
+      "bytes": 4035,
+      "sha256": "35050bd171cbd9886de8c3a6937eaa4e282168843d9857d95fd56bfb3036ecfb"
     },
     {
       "path": "en/margin-calculator.html",
@@ -7409,13 +7548,13 @@
     },
     {
       "path": "en/products.html",
-      "bytes": 4924,
-      "sha256": "8d16d641f5fb2b9872b1efe18431c97bbc6854f18b6643a1a10925e8a765009d"
+      "bytes": 5273,
+      "sha256": "555515ec1a72155017539a616516e5fb07b2b719bce02a9953b5b36e774d89a4"
     },
     {
       "path": "en/travel.html",
-      "bytes": 8207,
-      "sha256": "195c9606c741c2c6b69fee531d37edfe664e827821afcf2052667686ef1263d6"
+      "bytes": 8556,
+      "sha256": "d582243eb34842d61e916df574879a3fe46f70a20b43839069552ee2c64c2823"
     },
     {
       "path": "en/world-capitals-quiz.html",
@@ -7424,8 +7563,8 @@
     },
     {
       "path": "founder.html",
-      "bytes": 4783,
-      "sha256": "b08bea480fd3c1c7746264afc00dbe9171987f0b9fd3ce58e9046a08d1be5ad3"
+      "bytes": 5162,
+      "sha256": "77dbb320d261fd69540686e32a80ace6cb5e17823e5fb9b55e46e585dfd74929"
     },
     {
       "path": "genesis-privacy.html",
@@ -7444,8 +7583,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 11075,
-      "sha256": "46db75207ae2e7ab26166bbd56c75075f4c3884b10c779cb3ed1693ec85fffad"
+      "bytes": 11454,
+      "sha256": "d6c8868dae041c4c6613618c5160384a69b91013fbe4b67c278486e30aed8c35"
     },
     {
       "path": "kalkulyator-marzhi.html",
@@ -7469,8 +7608,8 @@
     },
     {
       "path": "products.html",
-      "bytes": 11805,
-      "sha256": "fca47ea94c9544b5b01f7e634a9f126d3225586b076ca7c791bc569b0cc88c37"
+      "bytes": 12184,
+      "sha256": "2bced79b203e9b6667185d724ee5de249f18fc0e26db703a2b064e3da583242b"
     },
     {
       "path": "PRODUCTS.md",
@@ -7504,8 +7643,8 @@
     },
     {
       "path": "travel.html",
-      "bytes": 11215,
-      "sha256": "89c8e8a59c98c5a57577dd90cd9d5cc3a34443a9aa73166b77d0a7b41945bcde"
+      "bytes": 11594,
+      "sha256": "2069ad31f0d1a80db908468f994af923d02d588510b1543d82f379e2f8caafc0"
     },
     {
       "path": "world-capitals-quiz.png",
@@ -7519,23 +7658,23 @@
     },
     {
       "path": "zh-cn/about.html",
-      "bytes": 2799,
-      "sha256": "1a28f7afe641b00a37e4f99c8a07313a0283165cfbef7b4ff4dbaaad6233d662"
+      "bytes": 3151,
+      "sha256": "f2bff3e37ad3b0fc90829e32872a1d310b06f9b7974eb0db6185f9d33e31869b"
     },
     {
       "path": "zh-cn/index.html",
-      "bytes": 3987,
-      "sha256": "86959f36c91a9a09def616c2e9637a162c4f4b19fdd9b502789590c41c36c301"
+      "bytes": 4339,
+      "sha256": "3abcd271647e847f180151f6c29ca12c01bcc7ab8c47ff4c3ba0ec5f3cba1d7c"
     },
     {
       "path": "zh-cn/products.html",
-      "bytes": 5432,
-      "sha256": "acae99d0f37342d7fbb086e5fcf96b5891c4337b191bfb58bafcd1906b010bbd"
+      "bytes": 5784,
+      "sha256": "7862d8c9ff735bd8e9efdb1ff65978f93383aef7f6fdbaacb4190e3eff62a385"
     },
     {
       "path": "zh-cn/travel.html",
-      "bytes": 7272,
-      "sha256": "c5165764434325c29772a76dd92499e01b063269d3654d278bc18f26d05db619"
+      "bytes": 7624,
+      "sha256": "a0b7e1f6949ad020e2eea3fcd4a50ce8981649b4b0874470f99ec250b4984da3"
     }
   ]
 }

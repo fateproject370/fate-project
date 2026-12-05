@@ -34,6 +34,21 @@ const assertMultisetEqual = (name, before, after, projection) => {
   }
 };
 
+const comparableScript = ({ index, ...script }) => script;
+
+const assertScriptsPreserved = (page, before, after) => {
+  let cursor = 0;
+  for (const baselineScript of before) {
+    const expected = stableString(comparableScript(baselineScript));
+    while (cursor < after.length && stableString(comparableScript(after[cursor])) !== expected) cursor += 1;
+    if (cursor === after.length) {
+      failures.push(`${page}: baseline script block removed, changed or reordered`);
+      return;
+    }
+    cursor += 1;
+  }
+};
+
 assertMultisetEqual(
   'external anchors',
   baseline.invariants.externalAnchors,
@@ -66,10 +81,7 @@ for (const beforePage of baseline.pages) {
     stableString(beforePage.meta) === stableString(afterPage.meta),
     `${beforePage.path}: meta tags changed`,
   );
-  assert(
-    stableString(beforePage.scripts) === stableString(afterPage.scripts),
-    `${beforePage.path}: script block changed`,
-  );
+  assertScriptsPreserved(beforePage.path, beforePage.scripts, afterPage.scripts);
   assert(
     stableString(beforePage.statuses) === stableString(afterPage.statuses),
     `${beforePage.path}: partner/product status changed`,
