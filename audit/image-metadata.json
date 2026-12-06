@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "images": [
+    {
+      "file": "assets/img/tech-datacenter-cinematic.jpg",
+      "name": "tech-datacenter-cinematic.jpg",
+      "bytes": 200973,
+      "width": 1672,
+      "height": 941,
+      "sha256": "f4231c201146e746bde74ddfbf96c0cef9b8df4353a3bc28766f910aff6bb8e0",
+      "metadata": [],
+      "colorProfiles": [],
+      "forbiddenStrings": [],
+      "clean": true
+    },
+    {
+      "file": "assets/img/travel-airport-cinematic.jpg",
+      "name": "travel-airport-cinematic.jpg",
+      "bytes": 211796,
+      "width": 1672,
+      "height": 941,
+      "sha256": "69ee3095c451e5c4e2e7afa01b577198ddcbd797f6dd3e46a032229ec7064575",
+      "metadata": [],
+      "colorProfiles": [],
+      "forbiddenStrings": [],
+      "clean": true
+    }
+  ],
+  "failures": []
+}

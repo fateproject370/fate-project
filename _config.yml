@@ -1,0 +1,9 @@
+exclude:
+  - audit
+  - docs
+  - README.md
+  - PRODUCTS.md
+  - assets/img/cinematic-tech.svg
+  - assets/img/cinematic-travel.svg
+  - assets/img/tech-infrastructure.svg
+  - assets/img/travel-skyline.svg

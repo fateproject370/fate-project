@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-05",
+  "browser": "in-app browser",
+  "sharedPageMatrix": {
+    "pages": 12,
+    "viewports": [
+      "360x800",
+      "768x1024",
+      "1920x1080"
+    ],
+    "checks": 36,
+    "failures": 0
+  },
+  "referencePageMatrix": {
+    "pages": [
+      "products-ru",
+      "travel-zh"
+    ],
+    "viewports": [
+      "360x800",
+      "390x844",
+      "768x1024",
+      "1366x768",
+      "1440x900",
+      "1920x1080"
+    ],
+    "checks": 12,
+    "failures": 0
+  },
+  "openMenuChecks": {
+    "pages": [
+      "products-ru",
+      "travel-zh"
+    ],
+    "viewports": [
+      "360x800",
+      "390x844",
+      "768x1024"
+    ],
+    "checks": 6,
+    "failures": 0,
+    "minimumControlHeight": 44
+  },
+  "console": {
+    "pages": [
+      "travel-ru",
+      "travel-en"
+    ],
+    "errors": 0,
+    "warnings": 0
+  },
+  "screenshots": [
+    {
+      "file": "products-ru-desktop-1672x941.jpg",
+      "cssViewport": "1672x941",
+      "encodedPixels": "1237x933",
+      "sha256": "f9a7e42a5c8a09957233d04cc3a20198070cf1ed84045ff5607193c7b4c7a1d5"
+    },
+    {
+      "file": "travel-zh-desktop-1672x941.jpg",
+      "cssViewport": "1672x941",
+      "encodedPixels": "1237x933",
+      "sha256": "6809576052730f9585d0ae023d6980eccbd9cd248394cd2c38d066b1f7fde946"
+    },
+    {
+      "file": "products-ru-mobile-390x844.jpg",
+      "cssViewport": "390x844",
+      "encodedPixels": "375x812",
+      "sha256": "8c02b3fb6c6ef74f3ead5c17337736bc7b0e282f4389615a89bf2a84ccc37b21"
+    },
+    {
+      "file": "travel-zh-mobile-390x844.jpg",
+      "cssViewport": "390x844",
+      "encodedPixels": "375x812",
+      "sha256": "eb5c27a0203df54ca3a9db672df674da656fd68d3a275bd775a718c1e1dbbbce"
+    }
+  ]
+}
