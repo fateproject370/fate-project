@@ -1402,3 +1402,23 @@ body.tech-site .page-shell > .section.section-rudar-mobile {
 @media (max-width: 640px) {
   .rudar-mobile-banner { border-radius: 14px; }
 }
+
+/* Subtle radar tracery in unused areas of travel partner cards */
+body.travel-site #pipeline .card-grid .card {
+  background-image:
+    radial-gradient(ellipse at 68% 69%, transparent 0 42px, rgba(85, 206, 241, 0.075) 43px, transparent 44px, transparent 73px, rgba(85, 206, 241, 0.055) 74px, transparent 75px, transparent 107px, rgba(85, 206, 241, 0.045) 108px, transparent 109px),
+    linear-gradient(135deg, transparent 65%, rgba(80, 190, 225, 0.04) 65.2%, transparent 65.5%);
+  background-repeat: no-repeat;
+}
+body.travel-site #pipeline .card-grid .card:nth-child(3n+2) {
+  background-image:
+    radial-gradient(ellipse at 34% 72%, transparent 0 42px, rgba(85, 206, 241, 0.065) 43px, transparent 44px, transparent 73px, rgba(85, 206, 241, 0.045) 74px, transparent 75px, transparent 107px, rgba(85, 206, 241, 0.035) 108px, transparent 109px),
+    linear-gradient(45deg, transparent 66%, rgba(80, 190, 225, 0.035) 66.2%, transparent 66.5%);
+}
+body.travel-site #available .card-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  max-width: 760px;
+}
+@media (max-width: 640px) {
+  body.travel-site #available .card-grid { grid-template-columns: 1fr; }
+}
