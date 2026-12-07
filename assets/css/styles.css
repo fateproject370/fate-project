@@ -1376,3 +1376,29 @@ body.travel-site .card-grid .card:nth-child(3n)::before {
   body.tech-site .card-grid .card::before,
   body.travel-site .card-grid .card::before { opacity: 0.52; }
 }
+
+/* RUDAR Mobile: full-width official promotional image, no standalone R */
+body.tech-site .page-shell > .section.section-rudar-mobile {
+  padding: 0;
+  border: 0;
+  border-radius: 20px;
+  overflow: visible;
+  background: transparent;
+  box-shadow: none;
+}
+.rudar-mobile-banner {
+  overflow: hidden;
+  border: 1px solid rgba(86, 210, 243, 0.35);
+  border-radius: 20px;
+  background: #03111e;
+  box-shadow: 0 16px 42px rgba(0, 0, 0, 0.35);
+}
+.rudar-mobile-banner img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 0;
+}
+@media (max-width: 640px) {
+  .rudar-mobile-banner { border-radius: 14px; }
+}
