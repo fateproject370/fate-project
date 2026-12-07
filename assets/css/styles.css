@@ -1289,3 +1289,90 @@ h2 {
     transition: none;
   }
 }
+
+/* Technology ornaments for product, bot, partner and travel cards */
+body.tech-site .card-grid .card,
+body.travel-site .card-grid .card {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+body.tech-site .card-grid .card > *,
+body.travel-site .card-grid .card > * { position: relative; z-index: 1; }
+body.tech-site .card-grid .card::before,
+body.travel-site .card-grid .card::before {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  top: -60px;
+  right: -54px;
+  width: 188px;
+  height: 188px;
+  pointer-events: none;
+  border: 1px solid rgba(87, 206, 243, 0.18);
+  border-radius: 50%;
+  background: repeating-radial-gradient(circle, transparent 0 15px, rgba(97, 208, 238, 0.11) 16px, transparent 17px),
+    conic-gradient(from 25deg, transparent 0 45deg, rgba(69, 190, 228, 0.13) 46deg 48deg, transparent 49deg 150deg, rgba(69, 190, 228, 0.14) 151deg 153deg, transparent 154deg);
+  opacity: 0.88;
+}
+body.tech-site .card-grid .card::after,
+body.travel-site .card-grid .card::after {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  right: 12px;
+  bottom: 12px;
+  width: 95px;
+  height: 53px;
+  pointer-events: none;
+  opacity: 0.27;
+  background:
+    linear-gradient(90deg, transparent 0 24%, rgba(80, 207, 240, 0.5) 25% 26%, transparent 27% 100%),
+    linear-gradient(0deg, transparent 0 44%, rgba(80, 207, 240, 0.48) 45% 47%, transparent 48% 100%),
+    radial-gradient(circle at 25% 46%, #5bdaff 0 3px, transparent 4px),
+    radial-gradient(circle at 80% 47%, #5bdaff 0 3px, transparent 4px);
+}
+body.tech-site .card-grid .card:nth-child(3n+2)::before,
+body.travel-site .card-grid .card:nth-child(3n+2)::before {
+  border-radius: 18%;
+  transform: rotate(18deg);
+}
+body.tech-site .card-grid .card:nth-child(3n)::before,
+body.travel-site .card-grid .card:nth-child(3n)::before {
+  transform: scale(0.85) rotate(-24deg);
+  right: -64px;
+}
+.rudar-mobile-teaser {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: clamp(18px, 3vw, 42px);
+}
+.rudar-mobile-teaser h2 { margin-bottom: 12px; letter-spacing: 0.015em; }
+.rudar-mobile-teaser .rudar-mark {
+  flex: 0 0 clamp(126px, 24%, 200px);
+  min-height: 138px;
+  position: relative;
+  overflow: hidden;
+}
+.rudar-mobile-teaser .rudar-mark span {
+  font-size: clamp(4.5rem, 8vw, 7rem);
+  letter-spacing: -0.07em;
+}
+.rudar-mobile-teaser .rudar-mark::before,
+.rudar-mobile-teaser .rudar-mark::after {
+  content: "";
+  position: absolute;
+  border: 1px solid rgba(96, 220, 247, 0.25);
+  border-radius: 50%;
+  pointer-events: none;
+}
+.rudar-mobile-teaser .rudar-mark::before { width: 145px; height: 145px; }
+.rudar-mobile-teaser .rudar-mark::after { width: 215px; height: 215px; }
+@media (max-width: 640px) {
+  .rudar-mobile-teaser { gap: 12px; }
+  .rudar-mobile-teaser .rudar-mark { min-height: 112px; flex-basis: 110px; }
+  .rudar-mobile-teaser .rudar-mark span { font-size: 4.1rem; }
+  body.tech-site .card-grid .card::before,
+  body.travel-site .card-grid .card::before { opacity: 0.52; }
+}
