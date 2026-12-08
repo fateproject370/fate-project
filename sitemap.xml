@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://fateproject.ru/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://fateproject.ru/products.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://fateproject.ru/products.html</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://fateproject.ru/founder.html</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://fateproject.ru/kalkulyator-marzhi.html</loc><lastmod>2026-11-03</lastmod></url>
   <url><loc>https://fateproject.ru/stolitsy-mira-test.html</loc><lastmod>2026-11-03</lastmod></url>
@@ -12,6 +12,10 @@
   <url><loc>https://fateproject.ru/en/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://fateproject.ru/en/products.html</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://fateproject.ru/en/about.html</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://fateproject.ru/travel.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://fateproject.ru/travel.html</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://fateproject.ru/en/travel.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://fateproject.ru/zh-cn/</loc></url>
+  <url><loc>https://fateproject.ru/zh-cn/products.html</loc></url>
+  <url><loc>https://fateproject.ru/zh-cn/travel.html</loc></url>
+  <url><loc>https://fateproject.ru/zh-cn/about.html</loc></url>
 </urlset>
