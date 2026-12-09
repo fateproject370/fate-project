@@ -1499,3 +1499,40 @@ body.tech-site .card-grid .card.signature-card .signature-brand-copy small {colo
   body.tech-site .card-grid .card.signature-card .signature-brand-image {width:76px;height:76px;border-radius:17px;padding:9px;}
   body.tech-site .card-grid .card.signature-card .signature-brand-copy strong {font-size:13px;}
 }
+
+/* Travel partner identity: use the generous space between copy and action */
+body.travel-site .card-grid .card:has(> .partner-brand-corner) {
+  display:flex;
+  flex-direction:column;
+}
+body.travel-site .card-grid .card > .partner-brand-corner {
+  position:relative;
+  inset:auto;
+  align-self:center;
+  z-index:2;
+  flex:0 0 auto;
+  width:104px;
+  height:104px;
+  margin:auto 0 18px;
+  padding:15px;
+  border-radius:23px;
+  background:rgba(255,255,255,.97);
+  object-fit:contain;
+  box-shadow:0 14px 36px rgba(0,0,0,.24);
+}
+body.travel-site .card-grid .card:has(> .partner-brand-corner) > .tag {margin-right:0}
+body.travel-site .card-grid .card:has(> .partner-brand-corner) > h3 {
+  padding-right:0;
+  min-height:0;
+}
+@media (max-width:640px) {
+  body.travel-site .card-grid .card > .partner-brand-corner {
+    position:relative;
+    inset:auto;
+    width:90px;
+    height:90px;
+    margin:24px auto 16px;
+    padding:13px;
+    border-radius:20px;
+  }
+}
