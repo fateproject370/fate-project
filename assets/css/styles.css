@@ -1536,3 +1536,34 @@ body.travel-site .card-grid .card:has(> .partner-brand-corner) > h3 {
     border-radius:20px;
   }
 }
+
+/* Editorial logo placement per travel partner. Rules override generic centered style. */
+body.travel-site .card-grid .card.partner-layout-top > .partner-brand-corner {
+  position:absolute;top:17px;right:17px;left:auto;bottom:auto;
+  width:70px;height:70px;margin:0;padding:10px;border-radius:17px;align-self:auto;
+}
+body.travel-site .card-grid .card.partner-layout-top > .tag {margin-right:78px;}
+body.travel-site .card-grid .card.partner-layout-top > h3 {
+  padding-right:76px;min-height:44px;
+}
+body.travel-site .card-grid .card.partner-layout-bottom > .partner-brand-corner,
+body.travel-site .card-grid .card.partner-layout-bottom-large > .partner-brand-corner {
+  position:relative;inset:auto;align-self:flex-end;
+  width:98px;height:98px;margin:auto 5px 14px;padding:13px;border-radius:21px;
+}
+body.travel-site .card-grid .card.partner-layout-bottom-large > .partner-brand-corner {
+  width:120px;height:120px;margin:auto 5px 16px;padding:16px;border-radius:26px;
+}
+body.travel-site .card-grid .card.partner-layout-bottom > h3,
+body.travel-site .card-grid .card.partner-layout-bottom-large > h3 {
+  padding-right:0;min-height:0;
+}
+@media (max-width:640px) {
+  body.travel-site .card-grid .card.partner-layout-top > .partner-brand-corner {
+    position:absolute;top:13px;right:13px;width:62px;height:62px;margin:0;padding:9px;
+  }
+  body.travel-site .card-grid .card.partner-layout-top > .tag {margin-right:70px;}
+  body.travel-site .card-grid .card.partner-layout-top > h3 {padding-right:60px;}
+  body.travel-site .card-grid .card.partner-layout-bottom > .partner-brand-corner {width:86px;height:86px;margin:22px 4px 14px;padding:11px;}
+  body.travel-site .card-grid .card.partner-layout-bottom-large > .partner-brand-corner {width:104px;height:104px;margin:22px 4px 14px;padding:14px;}
+}
