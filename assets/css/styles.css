@@ -1466,3 +1466,36 @@ body.travel-site .card-grid .card:has(> .partner-brand-corner)::before {opacity:
   body.tech-site .card-grid .card:has(> .partner-brand-corner) > h3,
   body.travel-site .card-grid .card:has(> .partner-brand-corner) > h3 {padding-right:48px;}
 }
+
+/* Signature card: larger Kontur identity in previously unused lower space */
+body.tech-site .card-grid .card.signature-card {display:flex;flex-direction:column;}
+body.tech-site .card-grid .card.signature-card .signature-brand-panel {
+  display:flex;align-items:center;justify-content:center;gap:12px;
+  margin-top:auto;padding:28px 12px 12px;min-height:188px;
+  border-radius:14px;position:relative;overflow:hidden;
+  background:linear-gradient(145deg,rgba(52,142,170,.15),rgba(4,22,40,.44));
+  border:1px solid rgba(95,201,230,.16);
+}
+body.tech-site .card-grid .card.signature-card .signature-brand-panel::before {
+  content:"";position:absolute;inset:auto -44px -86px auto;width:190px;height:190px;
+  border:1px solid rgba(105,225,249,.18);border-radius:50%;
+  box-shadow:0 0 0 26px rgba(99,212,246,.045),0 0 0 58px rgba(99,212,246,.035);
+  pointer-events:none;
+}
+body.tech-site .card-grid .card.signature-card .signature-brand-art,
+body.tech-site .card-grid .card.signature-card .signature-brand-copy {position:relative;z-index:1;}
+body.tech-site .card-grid .card.signature-card .signature-brand-art {flex:0 0 100px;}
+body.tech-site .card-grid .card.signature-card .signature-brand-image {
+  display:block;width:100px;height:100px;padding:12px;object-fit:contain;
+  border-radius:23px;background:#fff;box-shadow:0 13px 25px rgba(0,0,0,.33);
+}
+body.tech-site .card-grid .card.signature-card .signature-brand-copy {display:flex;flex-direction:column;gap:5px;max-width:145px;}
+body.tech-site .card-grid .card.signature-card .signature-brand-kicker {font-size:11px;font-weight:850;letter-spacing:.14em;color:#66daf9;}
+body.tech-site .card-grid .card.signature-card .signature-brand-copy strong {font-size:15px;line-height:1.26;}
+body.tech-site .card-grid .card.signature-card .signature-brand-copy small {color:#b4cfdb;line-height:1.35;font-size:11px;}
+@media (max-width:640px) {
+  body.tech-site .card-grid .card.signature-card .signature-brand-panel {min-height:150px;padding:20px 10px 12px;}
+  body.tech-site .card-grid .card.signature-card .signature-brand-art {flex-basis:76px;}
+  body.tech-site .card-grid .card.signature-card .signature-brand-image {width:76px;height:76px;border-radius:17px;padding:9px;}
+  body.tech-site .card-grid .card.signature-card .signature-brand-copy strong {font-size:13px;}
+}
