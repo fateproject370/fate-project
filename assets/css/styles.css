@@ -1567,3 +1567,32 @@ body.travel-site .card-grid .card.partner-layout-bottom-large > h3 {
   body.travel-site .card-grid .card.partner-layout-bottom > .partner-brand-corner {width:86px;height:86px;margin:22px 4px 14px;padding:11px;}
   body.travel-site .card-grid .card.partner-layout-bottom-large > .partner-brand-corner {width:104px;height:104px;margin:22px 4px 14px;padding:14px;}
 }
+
+/* eSIM: corner placement, not an inline row; icons do not affect card dimensions */
+body.travel-site #available .card-grid .card.partner-layout-esim-bottom {
+  position:relative;
+}
+body.travel-site #available .card-grid .card.partner-layout-esim-bottom > .partner-brand-corner {
+  position:absolute;
+  inset:auto 17px 72px auto;
+  margin:0;
+  align-self:auto;
+  width:78px;
+  height:78px;
+  padding:10px;
+  border-radius:17px;
+  z-index:2;
+}
+body.travel-site #available .card-grid .card.partner-layout-esim-bottom > .tag {margin-right:0}
+body.travel-site #available .card-grid .card.partner-layout-esim-bottom > h3 {padding-right:0;min-height:0}
+@media (max-width:640px) {
+  body.travel-site #available .card-grid .card.partner-layout-esim-bottom > .partner-brand-corner {
+    position:absolute;
+    inset:auto 12px 70px auto;
+    margin:0;
+    width:64px;
+    height:64px;
+    padding:8px;
+    border-radius:14px;
+  }
+}
