@@ -49,7 +49,7 @@
   };
   const travelHosts = ['tp.st', 'esimpus.ru'];
   const businessHosts = ['bothelp.io', 'marquiz.ru', 'timeweb.com', 'timeweb.cloud', 'weeek.net'];
-  const digitalHosts = ['rustore.ru', 't.me', 'dhwnh.com', 'yynbx.com'];
+  const digitalHosts = ['rustore.ru', 't.me', 'dhwnh.com', 'yynbx.com', 'ogsib.com', 'rkdro.com'];
   const matchesHost = (hostname, hosts) =>
     hosts.some((host) => hostname === host || hostname.endsWith('.' + host));
 
