@@ -1596,3 +1596,45 @@ body.travel-site #available .card-grid .card.partner-layout-esim-bottom > h3 {pa
     border-radius:14px;
   }
 }
+
+/* Final visual calibration: smaller crisp favicons; aligned Tutu/Kiwitaxi row */
+body.travel-site .card-grid .card.partner-layout-top > .partner-brand-corner {
+  width:56px;height:56px;padding:8px;border-radius:13px;
+}
+body.travel-site .card-grid .card.partner-layout-top > .tag {margin-right:62px;}
+body.travel-site .card-grid .card.partner-layout-top > h3 {padding-right:60px;}
+body.travel-site .card-grid .card.partner-layout-bottom > .partner-brand-corner {
+  width:74px;height:74px;padding:10px;border-radius:17px;
+}
+body.travel-site .card-grid .card.partner-layout-bottom-large {
+  position:relative;
+}
+body.travel-site .card-grid .card.partner-layout-bottom-large > .partner-brand-corner {
+  position:absolute;
+  left:50%;right:auto;top:auto;bottom:128px;
+  transform:translateX(-50%);
+  width:90px;height:90px;
+  margin:0;padding:12px;border-radius:20px;
+  align-self:auto;
+}
+body.travel-site #available .card-grid .card.partner-layout-esim-bottom > .partner-brand-corner {
+  width:60px;height:60px;padding:8px;border-radius:13px;
+}
+@media (max-width:640px) {
+  body.travel-site .card-grid .card.partner-layout-top > .partner-brand-corner {
+    width:52px;height:52px;padding:7px;border-radius:12px;
+  }
+  body.travel-site .card-grid .card.partner-layout-top > .tag {margin-right:57px;}
+  body.travel-site .card-grid .card.partner-layout-top > h3 {padding-right:56px;}
+  body.travel-site .card-grid .card.partner-layout-bottom > .partner-brand-corner {
+    width:68px;height:68px;padding:9px;border-radius:15px;
+  }
+  body.travel-site .card-grid .card.partner-layout-bottom-large > .partner-brand-corner {
+    left:50%;right:auto;top:auto;bottom:112px;
+    transform:translateX(-50%);
+    width:82px;height:82px;padding:11px;border-radius:18px;margin:0;
+  }
+  body.travel-site #available .card-grid .card.partner-layout-esim-bottom > .partner-brand-corner {
+    width:54px;height:54px;padding:7px;border-radius:12px;
+  }
+}
