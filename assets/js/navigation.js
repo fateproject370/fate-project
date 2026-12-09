@@ -48,7 +48,7 @@
     contact: 'contact_email_click'
   };
   const travelHosts = ['tp.st', 'esimpus.ru'];
-  const businessHosts = ['bothelp.io', 'marquiz.ru', 'timeweb.com', 'timeweb.cloud', 'weeek.net', 'promo.diadoc.ru', 'kontur.ru'];
+  const businessHosts = ['bothelp.io', 'marquiz.ru', 'timeweb.com', 'timeweb.cloud', 'weeek.net', 'promo.diadoc.ru', 'kontur.ru', 'kontur-ep.ru'];
   const digitalHosts = ['rustore.ru', 't.me', 'dhwnh.com', 'yynbx.com', 'ogsib.com', 'rkdro.com'];
   const matchesHost = (hostname, hosts) =>
     hosts.some((host) => hostname === host || hostname.endsWith('.' + host));
