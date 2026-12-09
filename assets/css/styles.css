@@ -1638,3 +1638,32 @@ body.travel-site #available .card-grid .card.partner-layout-esim-bottom > .partn
     width:54px;height:54px;padding:7px;border-radius:12px;
   }
 }
+
+/* Refined endpoint positions after visual review: logos touch the radar-dot guide */
+body.travel-site .card-grid .card.partner-layout-bottom {
+  position:relative;
+}
+body.travel-site .card-grid .card.partner-layout-bottom > .partner-brand-corner {
+  position:absolute;top:auto;left:auto;right:17px;bottom:39px;
+  transform:none;align-self:auto;margin:0;
+  width:70px;height:70px;padding:10px;border-radius:16px;
+  z-index:2;
+}
+body.travel-site #available .card-grid .card.partner-layout-esim-bottom > .partner-brand-corner {
+  position:absolute;top:auto;left:auto;right:15px;bottom:35px;
+  margin:0;width:52px;height:52px;padding:8px;border-radius:12px;
+  object-fit:contain;z-index:2;
+}
+body.travel-site #available .card-grid .card.partner-layout-esim-bottom > p:first-of-type {
+  padding-right:0;
+}
+@media (max-width:640px) {
+  body.travel-site .card-grid .card.partner-layout-bottom > .partner-brand-corner {
+    position:absolute;top:auto;left:auto;right:12px;bottom:37px;
+    transform:none;margin:0;width:62px;height:62px;padding:8px;border-radius:14px;
+  }
+  body.travel-site #available .card-grid .card.partner-layout-esim-bottom > .partner-brand-corner {
+    position:absolute;top:auto;left:auto;right:11px;bottom:33px;
+    margin:0;width:46px;height:46px;padding:7px;border-radius:11px;
+  }
+}
