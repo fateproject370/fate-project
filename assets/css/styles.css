@@ -1667,3 +1667,24 @@ body.travel-site #available .card-grid .card.partner-layout-esim-bottom > p:firs
     margin:0;width:46px;height:46px;padding:7px;border-radius:11px;
   }
 }
+
+body.tech-site .bot-brand-grid .card:has(> .bot-original-avatar) {
+  --bot-avatar-size: 64px;
+  --bot-avatar-bottom: 45px;
+  padding-bottom: calc(var(--bot-avatar-size) + var(--bot-avatar-bottom) + 10px);
+}
+body.tech-site .bot-brand-grid .card > .bot-original-avatar {
+  position: absolute;
+  right: 18px;
+  bottom: var(--bot-avatar-bottom);
+  width: var(--bot-avatar-size);
+  height: var(--bot-avatar-size);
+  object-fit: contain;
+  border-radius: 8px;
+  pointer-events: none;
+}
+@media (max-width: 600px) {
+  body.tech-site .bot-brand-grid .card:has(> .bot-original-avatar) {
+    --bot-avatar-size: 56px;
+  }
+}
